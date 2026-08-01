@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PartnerPlatform.Api/PartnerPlatform.Api.csproj" />
+  <Project Path="PartnerPlatform.Domain/PartnerPlatform.Domain.csproj" />
+</Solution>
